@@ -8,7 +8,7 @@ docker/plugins/
 docker/postgres/
 
 # DBT cache
-banking_dbt/.dbt/
+banking_project/.dbt/
 banking_dbt/analyses/
 banking_dbt/logs/
 banking_dbt/macros/
@@ -16,6 +16,8 @@ banking_dbt/seeds/
 banking_dbt/target/
 banking_dbt/tests/
 
+
+.dbt
 .env
 __pycache__/
 *.pyc

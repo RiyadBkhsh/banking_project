@@ -6306,3 +6306,154 @@ File Path                                PID    Runtime      # DAGs    # Errors 
 /opt/airflow/dags/scd_snapshot.py                                 1           0  0.40s           2025-10-13T21:50:51
 ================================================================================
 [2025-10-13T21:51:05.595+0000] {manager.py:452} INFO - Exiting gracefully upon receiving signal 15
+[2025-10-13T21:51:47.311+0000] {manager.py:470} INFO - Processing files using up to 2 processes at a time 
+[2025-10-13T21:51:47.316+0000] {manager.py:471} INFO - Process each file at most once every 30 seconds
+[2025-10-13T21:51:47.321+0000] {manager.py:472} INFO - Checking for new files in /opt/airflow/dags every 300 seconds
+[2025-10-13T21:51:47.326+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2025-10-13T21:51:47.507+0000] {manager.py:740} INFO - There are 2 files in /opt/airflow/dags
+[2025-10-13T21:51:47.888+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                  PID  Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  ----------
+/opt/airflow/dags/minio_to_snowflake.py     35  0.16s             0           0
+/opt/airflow/dags/scd_snapshot.py           34  0.24s             0           0
+================================================================================
+[2025-10-13T21:52:18.440+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  6.70s           2025-10-13T21:51:54
+/opt/airflow/dags/scd_snapshot.py                                 1           0  1.41s           2025-10-13T21:51:49
+================================================================================
+[2025-10-13T21:52:48.740+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  1.90s           2025-10-13T21:52:26
+/opt/airflow/dags/scd_snapshot.py                                 1           0  0.24s           2025-10-13T21:52:19
+================================================================================
+[2025-10-13T21:53:19.542+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  1.23s           2025-10-13T21:52:58
+/opt/airflow/dags/scd_snapshot.py                                 1           0  0.38s           2025-10-13T21:52:50
+================================================================================
+[2025-10-13T21:53:50.159+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  1.38s           2025-10-13T21:53:30
+/opt/airflow/dags/scd_snapshot.py                                 1           0  0.24s           2025-10-13T21:53:20
+================================================================================
+[2025-10-13T21:54:20.592+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  0.82s           2025-10-13T21:54:01
+/opt/airflow/dags/scd_snapshot.py                                 1           0  0.28s           2025-10-13T21:53:51
+================================================================================
+[2025-10-13T21:54:50.784+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  2.51s           2025-10-13T21:54:34
+/opt/airflow/dags/scd_snapshot.py                                 1           0  0.34s           2025-10-13T21:54:21
+================================================================================
+[2025-10-13T21:55:20.924+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  1.20s           2025-10-13T21:55:05
+/opt/airflow/dags/scd_snapshot.py                                 1           0  0.25s           2025-10-13T21:54:52
+================================================================================
+[2025-10-13T21:55:51.568+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  0.97s           2025-10-13T21:55:37
+/opt/airflow/dags/scd_snapshot.py                                 1           0  0.25s           2025-10-13T21:55:23
+================================================================================
+[2025-10-13T21:56:22.209+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  1.26s           2025-10-13T21:56:09
+/opt/airflow/dags/scd_snapshot.py                                 1           0  0.25s           2025-10-13T21:55:53
+================================================================================
+[2025-10-13T21:56:47.560+0000] {manager.py:737} INFO - Searching for files in /opt/airflow/dags
+[2025-10-13T21:56:47.739+0000] {manager.py:740} INFO - There are 2 files in /opt/airflow/dags
+[2025-10-13T21:56:52.864+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  0.92s           2025-10-13T21:56:40
+/opt/airflow/dags/scd_snapshot.py                                 1           0  0.25s           2025-10-13T21:56:24
+================================================================================
+[2025-10-13T21:57:23.550+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  1.33s           2025-10-13T21:57:12
+/opt/airflow/dags/scd_snapshot.py                                 1           0  0.25s           2025-10-13T21:56:55
+================================================================================
+[2025-10-13T21:57:53.976+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  0.89s           2025-10-13T21:57:43
+/opt/airflow/dags/scd_snapshot.py                                 1           0  0.19s           2025-10-13T21:57:25
+================================================================================
+[2025-10-13T21:58:24.593+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  1.28s           2025-10-13T21:58:15
+/opt/airflow/dags/scd_snapshot.py                                 1           0  0.22s           2025-10-13T21:57:56
+================================================================================
+[2025-10-13T21:58:55.234+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  0.99s           2025-10-13T21:58:47
+/opt/airflow/dags/scd_snapshot.py                                 1           0  0.20s           2025-10-13T21:58:26
+================================================================================
+[2025-10-13T21:59:25.241+0000] {manager.py:878} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run
+---------------------------------------  -----  ---------  --------  ----------  --------------  -------------------
+/opt/airflow/dags/minio_to_snowflake.py                           1           0  1.58s           2025-10-13T21:59:19
+/opt/airflow/dags/scd_snapshot.py                                 1           0  0.25s           2025-10-13T21:58:57
+================================================================================
