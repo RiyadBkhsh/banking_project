@@ -1,0 +1,24 @@
+banking_project:
+  outputs:
+    dev:
+      account: wx33730.west-europe.azure
+      database: BANKING
+      password: D3iFEiK7dLgKLku
+      role: ACCOUNTADMIN
+      schema: ANALYTICS
+      threads: 4
+      type: snowflake
+      user: RIYADBKH
+      warehouse: COMPUTE_WH
+  target: dev
+dbt_project:
+  outputs:
+    dev:
+      catalog: dbt_tutorial_dev
+      host: dbc-64f0938a-d117.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/02430606846178d3
+      schema: source
+      threads: 1
+      token: dapi9c5068e8c3e22ece8304e895a6497e95
+      type: databricks
+  target: dev
