@@ -1,0 +1,18 @@
+Installing dbt project and profile setup
+Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_2' instead
+Info Created .vscode/extensions.json with dbt extension recommendation
+Success Project created successfully!
+Info Project name: jaffle_shop_2
+Info Project directory: jaffle_shop_2
+Info Setting up your profile...
+Info Creating new profile...
+No dbt_cloud.yml found - proceeding without cloud pre-population
+Success Profile written to ./.dbt\profiles.yml
+Validating profile inputs, adapters, and connection
+
+dbt-fusion 2.0.0-preview.45
+   Loading ~/.dbt/profiles.yml
+error: dbt1001: Profile 'jaffle_shop_2' not found in profiles.yml
+
+==================== Execution Summary =====================
+Finished 'init' with 1 error [1m 49s]

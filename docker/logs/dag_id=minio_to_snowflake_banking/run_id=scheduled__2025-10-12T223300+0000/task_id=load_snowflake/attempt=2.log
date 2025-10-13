@@ -1,0 +1,51 @@
+[2025-10-12T22:35:24.462+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2025-10-12T22:35:24.520+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: minio_to_snowflake_banking.load_snowflake scheduled__2025-10-12T22:33:00+00:00 [queued]>
+[2025-10-12T22:35:24.535+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: minio_to_snowflake_banking.load_snowflake scheduled__2025-10-12T22:33:00+00:00 [queued]>
+[2025-10-12T22:35:24.537+0000] {taskinstance.py:2306} INFO - Starting attempt 2 of 2
+[2025-10-12T22:35:24.558+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): load_snowflake> on 2025-10-12 22:33:00+00:00
+[2025-10-12T22:35:24.570+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'minio_to_snowflake_banking', 'load_snowflake', 'scheduled__2025-10-12T22:33:00+00:00', '--job-id', '30', '--raw', '--subdir', 'DAGS_FOLDER/minio_to_snowflake.py', '--cfg-path', '/tmp/tmpb1tk528u']
+[2025-10-12T22:35:24.575+0000] {standard_task_runner.py:91} INFO - Job 30: Subtask load_snowflake
+[2025-10-12T22:35:24.577+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=1348) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2025-10-12T22:35:24.579+0000] {standard_task_runner.py:64} INFO - Started process 1366 to run task
+[2025-10-12T22:35:24.668+0000] {task_command.py:426} INFO - Running <TaskInstance: minio_to_snowflake_banking.load_snowflake scheduled__2025-10-12T22:33:00+00:00 [running]> on host fa279e8d7d46
+[2025-10-12T22:35:24.817+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='minio_to_snowflake_banking' AIRFLOW_CTX_TASK_ID='load_snowflake' AIRFLOW_CTX_EXECUTION_DATE='2025-10-12T22:33:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-10-12T22:33:00+00:00'
+[2025-10-12T22:35:24.820+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2025-10-12T22:35:24.857+0000] {connection.py:521} INFO - Snowflake Connector for Python Version: 3.17.4, Python Version: 3.12.4, Platform: Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.36
+[2025-10-12T22:35:24.860+0000] {connection.py:1464} INFO - Connecting to GLOBAL Snowflake domain
+[2025-10-12T22:35:26.074+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2025-10-12T22:35:26.076+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/minio_to_snowflake.py", line 74, in load_to_snowflake
+    cur.execute(f"PUT file://{f} @%{table}")
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/cursor.py", line 1134, in execute
+    Error.errorhandler_wrapper(self.connection, self, error_class, errvalue)
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/errors.py", line 286, in errorhandler_wrapper
+    handed_over = Error.hand_to_other_handler(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/errors.py", line 341, in hand_to_other_handler
+    cursor.errorhandler(connection, cursor, error_class, error_value)
+  File "/home/airflow/.local/lib/python3.12/site-packages/snowflake/connector/errors.py", line 217, in default_errorhandler
+    raise error_class(
+snowflake.connector.errors.ProgrammingError: 002003 (02000): 01bfab6b-0207-57ff-0000-0004defe41c9: SQL compilation error:
+Stage 'BANKING.RAW."%CUSTOMERS"' does not exist or not authorized.
+[2025-10-12T22:35:26.094+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=minio_to_snowflake_banking, task_id=load_snowflake, run_id=scheduled__2025-10-12T22:33:00+00:00, execution_date=20251012T223300, start_date=20251012T223524, end_date=20251012T223526
+[2025-10-12T22:35:26.118+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 30 for task load_snowflake (002003 (02000): 01bfab6b-0207-57ff-0000-0004defe41c9: SQL compilation error:
+Stage 'BANKING.RAW."%CUSTOMERS"' does not exist or not authorized.; 1366)
+[2025-10-12T22:35:26.168+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2025-10-12T22:35:26.193+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-10-12T22:35:26.197+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
