@@ -16,3 +16,110 @@ error: dbt1001: Profile 'jaffle_shop_2' not found in profiles.yml
 
 ==================== Execution Summary =====================
 Finished 'init' with 1 error [1m 49s]
+[0m19:06:30.019442 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E5AC236FF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E5AB489580>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E5ACA4C800>]}
+
+
+============================== 19:06:30.079875 | 47b92d4d-42ad-4756-9986-71740816b825 ==============================
+[0m19:06:30.079875 [info ] [MainThread]: Running with dbt=1.10.13
+[0m19:06:30.080555 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'C:\\Users\\riyad\\.dbt', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt init', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'printer_width': '80', 'log_path': 'logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m19:06:40.868801 [debug] [MainThread]: Starter project path: C:\Users\riyad\banking-project\.venv\Lib\site-packages\dbt\include\starter_project
+[0m19:06:40.915479 [info ] [MainThread]: 
+Your new dbt project "banking_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m19:06:40.917482 [info ] [MainThread]: Setting up your profile.
+[0m19:07:44.075523 [info ] [MainThread]: Profile banking_project written to C:\Users\riyad\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m19:07:44.079490 [debug] [MainThread]: Command `dbt init` succeeded at 19:07:44.079490 after 74.34 seconds
+[0m19:07:44.080492 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E5ABB81A60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E5B0503620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E5AE9E0980>]}
+[0m19:07:44.081489 [debug] [MainThread]: Flushing usage events
+[0m19:07:45.072920 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:07:52.162925 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279F7FE0C50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279F7394110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279F7395970>]}
+
+
+============================== 19:07:52.173870 | 9c39ff32-97c7-48cc-84a8-12ffcdeb8824 ==============================
+[0m19:07:52.173870 [info ] [MainThread]: Running with dbt=1.10.13
+[0m19:07:52.174963 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt debug', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'printer_width': '80', 'quiet': 'False', 'use_experimental_parser': 'False', 'log_path': 'logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\riyad\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True'}
+[0m19:07:52.226303 [info ] [MainThread]: dbt version: 1.10.13
+[0m19:07:52.227184 [info ] [MainThread]: python version: 3.12.10
+[0m19:07:52.227684 [info ] [MainThread]: python path: C:\Users\riyad\banking-project\.venv\Scripts\python.exe
+[0m19:07:52.227684 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m19:07:52.743676 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.databricks'
+[0m19:07:52.744295 [info ] [MainThread]: Using profiles dir at C:\Users\riyad\.dbt
+[0m19:07:52.744933 [info ] [MainThread]: Using profiles.yml file at C:\Users\riyad\.dbt\profiles.yml
+[0m19:07:52.745491 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\riyad\banking-project\dbt_project.yml
+[0m19:07:52.746049 [info ] [MainThread]: Configuration:
+[0m19:07:52.746731 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m19:07:52.747298 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m19:07:52.747891 [info ] [MainThread]: Required dependencies:
+[0m19:07:52.749048 [debug] [MainThread]: Executing "git --help"
+[0m19:07:52.794173 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m19:07:52.795363 [debug] [MainThread]: STDERR: "b''"
+[0m19:07:52.795363 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m19:07:52.796474 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m19:07:52.797660 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m19:07:52.798840 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "dbt_project", target "dev" invalid: Runtime Error
+    Could not find adapter type databricks!
+
+
+[0m19:07:52.799991 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\riyad\banking-project\dbt_project.yml> not found
+
+[0m19:07:52.801681 [debug] [MainThread]: Command `dbt debug` failed at 19:07:52.801120 after 0.87 seconds
+[0m19:07:52.801681 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279F7A9CFE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279F7F80230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279F9D24BC0>]}
+[0m19:07:52.802239 [debug] [MainThread]: Flushing usage events
+[0m19:07:53.609449 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:19:55.588214 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B85987EC60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B85A7D1730>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B85A22DAC0>]}
+
+
+============================== 19:19:55.605107 | f358137d-98cc-4c77-b261-74c04537ed4c ==============================
+[0m19:19:55.605107 [info ] [MainThread]: Running with dbt=1.10.13
+[0m19:19:55.605107 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt debug', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'empty': 'None', 'printer_width': '80', 'log_path': 'logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\riyad\\.dbt'}
+[0m19:19:55.678653 [info ] [MainThread]: dbt version: 1.10.13
+[0m19:19:55.679654 [info ] [MainThread]: python version: 3.12.10
+[0m19:19:55.681664 [info ] [MainThread]: python path: C:\Users\riyad\banking-project\.venv\Scripts\python.exe
+[0m19:19:55.682657 [info ] [MainThread]: os info: Windows-11-10.0.26100-SP0
+[0m19:19:56.266559 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.databricks'
+[0m19:19:56.266559 [info ] [MainThread]: Using profiles dir at C:\Users\riyad\.dbt
+[0m19:19:56.279583 [info ] [MainThread]: Using profiles.yml file at C:\Users\riyad\.dbt\profiles.yml
+[0m19:19:56.279583 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\riyad\banking-project\dbt_project.yml
+[0m19:19:56.279583 [info ] [MainThread]: Configuration:
+[0m19:19:56.279583 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m19:19:56.279583 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m19:19:56.279583 [info ] [MainThread]: Required dependencies:
+[0m19:19:56.279583 [debug] [MainThread]: Executing "git --help"
+[0m19:19:56.334453 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m19:19:56.334453 [debug] [MainThread]: STDERR: "b''"
+[0m19:19:56.334453 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m19:19:56.334453 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m19:19:56.334453 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m19:19:56.334453 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "dbt_project", target "dev" invalid: Runtime Error
+    Could not find adapter type databricks!
+
+
+[0m19:19:56.334453 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\riyad\banking-project\dbt_project.yml> not found
+
+[0m19:19:56.334453 [debug] [MainThread]: Command `dbt debug` failed at 19:19:56.334453 after 1.00 seconds
+[0m19:19:56.334453 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B858244BC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B85C766000>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B85C86E6F0>]}
+[0m19:19:56.334453 [debug] [MainThread]: Flushing usage events
+[0m19:19:57.311912 [debug] [MainThread]: An error was encountered while trying to flush usage events
