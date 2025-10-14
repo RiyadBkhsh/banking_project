@@ -21,8 +21,8 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
-          # Pin stable dbt (avoid prerelease 1.11.x)
+          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+          # Pin stable dbt to avoid prereleases
           pip install "dbt-snowflake==1.8.4"
 
       - name: Run linters
@@ -53,14 +53,17 @@ jobs:
                 schema: ANALYTICS
           EOL
 
-      - name: Sanity check project file
+      - name: Debug repo layout & confirm project path
+        working-directory: banking_project
         run: |
-          pwd
+          echo "PWD: $(pwd)"
           ls -la
-          test -f dbt_project.yml || (echo "❌ dbt_project.yml not found at $(pwd)"; exit 1)
+          test -f dbt_project.yml || (echo "❌ dbt_project.yml missing in $(pwd)"; exit 1)
 
       - name: dbt deps (validation)
+        working-directory: banking_project
         run: dbt deps --project-dir .
 
       - name: dbt compile (validation)
+        working-directory: banking_project
         run: dbt compile --project-dir .
