@@ -39,7 +39,7 @@ jobs:
         run: |
           mkdir -p ~/.dbt
           cat > ~/.dbt/profiles.yml <<'EOL'
-          banking_dbt:
+          banking_project:
             target: dev
             outputs:
               dev:
