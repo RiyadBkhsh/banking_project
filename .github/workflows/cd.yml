@@ -19,7 +19,7 @@ jobs:
       # Python setup
       # ------------------------
       - name: Setup Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: "3.11"
 
@@ -29,16 +29,17 @@ jobs:
       - name: Install dbt Snowflake adapter
         run: |
           python -m pip install --upgrade pip
-          pip install dbt-snowflake
+          # Pin stable to avoid prereleases (you saw 1.11.0-b3 earlier)
+          pip install "dbt-snowflake==1.8.4"
 
       # ------------------------
-      # Configure dbt profile
+      # Configure dbt profile (must match `profile: banking_project`)
       # ------------------------
       - name: Setup dbt profile
         run: |
           mkdir -p ~/.dbt
           cat > ~/.dbt/profiles.yml <<EOL
-          banking_dbt:
+          banking_project:
             target: prod
             outputs:
               prod:
@@ -53,11 +54,25 @@ jobs:
           EOL
 
       # ------------------------
+      # Sanity check: we should be in the directory with dbt_project.yml
+      # ------------------------
+      - name: Confirm project path
+        working-directory: banking_project
+        run: |
+          echo "PWD: $(pwd)"
+          test -f dbt_project.yml || (echo "❌ dbt_project.yml missing in $(pwd)"; exit 1)
+
+      # ------------------------
       # Deploy dbt project
       # ------------------------
-      - name: dbt run + test (prod)
-        run: |
-          cd banking_dbt
-          dbt deps
-          dbt run    # builds production models on Snowflake
-          dbt test   # validates production data
+      - name: dbt deps
+        working-directory: banking_project
+        run: dbt deps --project-dir .
+
+      - name: dbt run (prod)
+        working-directory: banking_project
+        run: dbt run --project-dir . --target prod
+
+      - name: dbt test (prod)
+        working-directory: banking_project
+        run: dbt test --project-dir . --target prod
